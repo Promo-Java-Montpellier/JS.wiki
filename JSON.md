@@ -20,7 +20,7 @@ var myJSON = JSON.stringify(myObj);
 ```
 ### Convertir en JSON : parse
 
+```son
 var myJSON = '{"name":"John", "age":31, "city":"New York"}';
 var myObj = JSON.parse(myJSON);
-
-
+```
